@@ -1,7 +1,7 @@
 ############################################################
 # ASQBioCrypto2026
 # EncryptClassBio.py
-#
+# Ahmad Salman Ahmad AlQudah
 # Dynamic DNA Diffusion - Encryption
 #
 # Secret Key
