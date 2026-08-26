@@ -1,0 +1,12 @@
+width=319
+height=318
+dna_length=405012
+dna_length_without_u=405011
+dna_padding=1
+packed_bytes=101253
+image_padding=189
+u_position=135004
+fingerprint=601a97ab0ba74f62a09fa0a4b37a28c4a66fb15a83f5936db6609f5c950bd06f
+encoding=2-bit DNA packing
+mapping=A:00,T:01,C:10,G:11
+format=8-bit grayscale PNG
